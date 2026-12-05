@@ -27,8 +27,8 @@ Gosto de transformar ideias em soluções funcionais, sempre buscando aprender n
 ### GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nayelycolque&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayelycolque&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" />
 </p>
 
 ---

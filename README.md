@@ -1,25 +1,49 @@
 
-# Prazer, Nayely Colque Mamani
-**Técnica em Desenvolvimento de Sistemas | [Etec Professor Horácio Augusto da Silveira](https://etechoracio.com.br/has/)**
+<h1 align="center">Nayely Colque Mamani</h1>
 
-<div align="center">
+<p align="center">
+  <strong>Desenvolvimento de Sistemas</strong>
+</p>
+
+<p align="center">
+  Técnica em Desenvolvimento de Sistemas pela 
+  <a href="https://etechoracio.com.br/has/">ETEC Professor Horácio Augusto da Silveira</a>
+</p>
 
 ---
 
-Desenvolvedora com foco em tecnologias Microsoft e frameworks modernos de front-end, 
-criando soluções eficientes e centradas no usuário.
-<br><br>
+### Sobre mim
 
-<img src="https://skillicons.dev/icons?i=dotnet,angular,react,vue,ts,js,html,css,figma&theme=dark" />
-<br><br>
+Sou técnica em Desenvolvimento de Sistemas, interessada em tecnologia, desenvolvimento de software e criação de interfaces intuitivas. Tenho experiência acadêmica com desenvolvimento de aplicações, integração entre front-end e back-end e prototipagem de interfaces.
 
-<img src="https://github-readme-stats.vercel.app/api?username=nayelycolque&show_icons=true&theme=react&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&hide_border=true" alt="Estatísticas do GitHub" height="150px"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayelycolque&layout=compact&theme=react&border_color=30363d&bg_color=0d1117&title_color=58a6ff&hide_border=true" alt="Linguagens mais usadas" height="150px"/>
-<br><br>
+Gosto de transformar ideias em soluções funcionais, sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
 
-**Caso queira falar comigo:**
+### Tecnologias
 
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nayelycolquemamani@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayelycolque/)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,angular,react,ts,js,html,css,sql,figma,git&theme=dark" />
+</p>
 
-</div>
+### GitHub
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nayelycolque&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayelycolque&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+---
+
+### Contato
+
+<p align="center">
+  <a href="mailto:nayelycolquemamani@gmail.com">
+    <img src="https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nayelycolque/">
+    <img src="https://img.shields.io/badge/LinkedIn-181818?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Construindo, aprendendo e evoluindo através da tecnologia.</sub>
+</p>

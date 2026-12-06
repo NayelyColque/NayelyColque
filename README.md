@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Técnica em Desenvolvimento de Sistemas pela 
+  Técnica em Desenvolvimento de Sistemas pela
   <a href="https://etechoracio.com.br/has/">ETEC Professor Horácio Augusto da Silveira</a>
 </p>
 
@@ -24,10 +24,8 @@ Gosto de transformar ideias em soluções funcionais, sempre buscando aprender n
   <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,angular,react,ts,js,html,css,sql,figma,git&theme=dark" />
 </p>
 
-### GitHub
 
 <p align="center">
-  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
   <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" />
 </p>
 
